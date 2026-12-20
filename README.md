@@ -58,3 +58,74 @@ Using Pareto analysis, the system isolates high-defect sellers (accounting for o
 ```bash
 git clone https://github.com/prerna354/ReturnLeak-AI.git
 cd ReturnLeak-AI
+
+ 
+
+### 2. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Generate the Dataset
+
+```bash
+python generate_data.py
+```
+
+This generates the CSV datasets inside the `data/` directory.
+
+### 4. Run the Data Analysis
+
+```bash
+python analysis.py
+```
+
+This runs the analytical pipeline and displays financial leakage metrics, category-level analysis, seller risk rankings, and projected mitigation savings.
+
+### 5. Launch the Interactive Dashboard
+
+```bash
+streamlit run app.py
+```
+
+Open the local URL displayed in your terminal to explore the dashboard.
+
+---
+
+## Project Structure
+
+```text
+ReturnLeak-AI/
+├── data/
+├── app.py
+├── analysis.py
+├── generate_data.py
+├── queries.sql
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## PostgreSQL Analytics
+
+The `queries.sql` file contains the PostgreSQL schema and analytical queries for category-level financial leakage, seller risk ranking, and regional return analysis.
+
+**Note:** The Streamlit dashboard and Python analysis currently use generated CSV files. The PostgreSQL workflow is a separate SQL component and requires the corresponding tables to be populated before running its analytical queries.
+
+**Warning:** The SQL setup section includes `DROP TABLE IF EXISTS` statements. Review the script before execution because it removes existing tables with matching names.
+
+## Dataset Disclaimer
+
+This project uses synthetically generated e-commerce data for demonstration and analytical purposes. The findings and projected savings are simulated estimates, not verified results from a real business deployment.
+
+## Future Enhancements
+
+- Integrate PostgreSQL directly with the dashboard.
+- Add automated data validation and testing.
+- Deploy the Streamlit dashboard to a cloud platform.
+
+## License
+
+This project is available for educational and portfolio demonstration purposes.
+
