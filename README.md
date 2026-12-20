@@ -130,23 +130,24 @@ This project uses synthetically generated e-commerce data for demonstration and 
 This project is available for educational and portfolio demonstration purposes.
  
 
+ 
+
 ## Dashboard Preview
 
 ### 1. Main Dashboard
 
-![ReturnLeak AI Dashboard](dashboard.png)
+![ReturnLeak AI Dashboard](screenshots/dashboard.png.png)
 
 ### 2. Category Analysis
 
-![Category Analysis](category%20analysis.png)
+![Category Analysis](screenshots/category%20analysis.png.png)
 
 ### 3. Dashboard Analytics
 
-![ReturnLeak AI Analytics](Returnleak-AI%20dashboard.png)
+![ReturnLeak AI Analytics](screenshots/Returnleak-AI%20dashboard.png.png)
 
 ### 4. Seller Analysis
 
-![Seller Analysis](Returnleak-AI%20dashboard1.png)
-
+![Seller Analysis](screenshots/Returnleak-AI%20dashboard1.png.png)
 
 
